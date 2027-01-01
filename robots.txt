@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /cv/
+Disallow: /*.jpg$
+Disallow: /*.png$
+Disallow: /*.webp$
